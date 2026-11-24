@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Méthodologie de Veille - Lucas SABLAN</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/logo portfolio sio.svg">
+    <script>
+        // Applique le thème mémorisé avant le chargement du CSS pour éviter le flash clair/sombre.
+        (function () {
+            try {
+                const theme = localStorage.getItem('portfolio-theme');
+                document.documentElement.dataset.theme = theme === 'dark' ? 'dark' : 'light';
+            } catch (error) {
+                document.documentElement.dataset.theme = 'light';
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/images/logo portfolio sio.svg" alt="Logo Portfolio" class="site-logo">
+                </a>
+                <a href="index.html">PortFolio/SABLAN.Lucas</a>
+            </div>
+            <button class="burger" aria-label="Ouvrir le menu">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Présentation</a></li>
+                <li><a href="identite-numerique.html">L’identité numérique</a></li>
+                <li><a href="cybersecurite.html">Cybersécurité</a></li>
+                <li><a href="ap.html">AP</a></li>
+                <li><a href="stage-1.html">Stage_1</a></li>
+                <li><a href="stage-2.html">Stage_2</a></li>
+                <li><a href="guide.html">Guide</a></li>
+                <li><a href="a-propos.html">À propos</a></li>
+            </ul>
+            <button class="theme-toggle" type="button"
+                    aria-label="Activer le mode sombre"
+                    aria-pressed="false"
+                    title="Activer le mode sombre">
+                <span class="theme-toggle-icon" aria-hidden="true">☀️</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="methodologie" class="conteneurs-details">
+            <h1>Ma démarche de veille</h1>
+            <h2>Outils et organisation</h2>
+            
+            <div style="background-color: var(--couleur-nav); padding: 2rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); text-align: left; margin-top: 2rem;">
+                <p style="margin-bottom: 1rem;"><strong>Agrégateur de flux utilisé :</strong> GitHub Actions, associé à des flux RSS de sources spécialisées.</p>
+                <p style="margin-bottom: 1rem;"><strong>Abonnements / Flux RSS :</strong> ANSSI et CERT-FR pour la cybersécurité, ainsi que la CNIL pour l'identité numérique. Ces sources institutionnelles permettent de suivre des informations fiables et régulièrement mises à jour.</p>
+                <p><strong>Organisation :</strong> Ma veille consiste à récupérer régulièrement les nouvelles publications provenant de ces sources, puis à sélectionner les informations les plus pertinentes en fonction du thème étudié. Les informations retenues sont enregistrées automatiquement dans un fichier JSON et affichées sur les pages de mon portfolio. Chaque veille comporte le titre, la date, la source, un résumé, une analyse personnelle et un lien vers la publication originale.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Lucas SABLAN | Portfolio BTS SIO SISR</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

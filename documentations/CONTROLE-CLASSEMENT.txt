@@ -1,0 +1,70 @@
+CONTRÔLE DU CLASSEMENT DES DOCUMENTS (dossier documentation/)
+
+Fichiers trouvés : 56 | affichés sur la page AP : 45 | non affichés : 11
+
+AFFICHÉ      AP 1.1  ODT            Ap 1.1/AP1 MISSION 1 SABLAN Lucas.odt
+AFFICHÉ      AP 1.1  PDF            Ap 1.1/AP1 MISSION 1 SABLAN Lucas.pdf
+AFFICHÉ      AP 1.2  ODT            Ap 1.2/AP 1.2  Projet Équipements SABLAN - EDDINE.odt
+AFFICHÉ      AP 1.2  ODT            Ap 1.2/AP 1.2  répartition pour nous deux, faite par Lucas.odt
+AFFICHÉ      AP 1.2  ODT            Ap 1.2/AP 1.2 Contexte de ce qu'on doit faire + résumer M2L.odt
+AFFICHÉ      AP 1.2  ODT            Ap 1.2/AP 1.2 Les Matériels à utiliser (choix du matériel) SABLAN Lucas.odt
+AFFICHÉ      AP 1.2  ODT            Ap 1.2/AP 1.2 Lucas et Kaemall-Eddine ce qu'on doit faire brouillon.odt
+AFFICHÉ      AP 1.2  ODT            Ap 1.2/AP 1.2 répartition équilibrer des tâches SABLAN Lucas.odt
+AFFICHÉ      AP 1.4  ODT            Ap 1.4/AP 1.4 Répartition de l’équipe.odt
+AFFICHÉ      AP 1.4  PDF            Ap 1.4/Etude des bâtiment + choix du câblage + recommandation position prise et baie Adriano.pdf
+AFFICHÉ      AP 1.4  PDF            Ap 1.4/Explication de mes taches - WIAM.pdf
+AFFICHÉ      AP 1.4  PDF            Ap 1.4/PARTIE   Analyse & Architecture Réseau SABLAN Lucas.pdf
+AFFICHÉ      AP 1.4  PDF            Ap 1.4/Partie WIAM – Matériel & Architecture réseau.pdf
+AFFICHÉ      AP 1.4  PDF            Ap 1.4/Répartition des équipes Faite - SABLAN Lucas.pdf
+AFFICHÉ      AP 1.4  PDF            Ap 1.4/TP AP 1.4  Architecture Réseau Lucas.Zois.Adriano.Wiam.pdf
+AFFICHÉ      AP 1.4  PDF            Ap 1.4/Tâches à faire pour le projet.pdf
+AFFICHÉ      AP 1.4  Image          Ap 1.4/image.plan.cablege.Adriano.png
+AFFICHÉ      AP 1.4  Image          Ap 1.4/packet tracer zois.PNG
+AFFICHÉ      AP 1.4  PDF            Ap 1.4/🔌 PLAN DE CÂBLAGE Adriano — BÂTIMENT PRINCIPAL _ AILE EST _ AILE OUEST.pdf
+AFFICHÉ      AP 2.1  PDF            Ap 2.1/AP-2-1- découpage réseau M2L 2025_2026.pdf
+AFFICHÉ      AP 2.1  PDF            Ap 2.1/Analyse du contexte M2L et contraintes de sécurité SABLAN Lucas.pdf
+AFFICHÉ      AP 2.1  PDF            Ap 2.1/Conception de l’architecture réseau globale et conception des VLAN SABLAN Lucas.pdf
+AFFICHÉ      AP 2.1  PDF            Ap 2.1/Le plan d’adressage IP SABLAN Lucas.pdf
+AFFICHÉ      AP 2.1  PDF            Ap 2.1/M2L-Contexte-V1.1.pdf
+AFFICHÉ      AP 2.1  Image          Ap 2.1/M2L-SchemaReseau.png
+AFFICHÉ      AP 2.1  Packet Tracer  Ap 2.1/Schéma réseau - Cisco Packet Tracer - SABLAN Lucas.pkt
+AFFICHÉ      AP 2.1  PDF            Ap 2.1/compte rendu.pdf
+AFFICHÉ      AP 2.1  PDF            Ap 2.1/recettage mission 2-1.pdf
+AFFICHÉ      AP 2.1  PDF            Ap 2.1/répartition.pdf
+AFFICHÉ      AP 2.2  PDF            Ap 2.2/2.2_-_mission_decoupage_reseau_sisr_-_M2L_2025_2026.pdf
+AFFICHÉ      AP 2.2  PDF            Ap 2.2/M2L-Contexte-V1.1.pdf
+AFFICHÉ      AP 2.2  PDF            Ap 2.2/Recettage_2.2.pdf
+AFFICHÉ      AP 2.2  Word           Ap 2.2/Répartition des tâches TP - AP2-2.docx
+AFFICHÉ      AP 2.2  PDF            Ap 2.2/TP M2L 2 noa delpech.pdf
+AFFICHÉ      AP 2.2  Lien           Ap 2.2/lien du site _ Trello - TP - AP2-2.txt
+NON AFFICHÉ  Ap 2.2/tp swsithc config.pdf -> un mot de passe figure en clair dans le document : non affiché
+AFFICHÉ      AP 2.2  PDF            Ap 2.2/vlan document.pdf
+AFFICHÉ      AP 2.3  PDF            Ap 2.3/2.3_-_mission_domaine_sisr_-_M2L_2025_2026.pdf
+AFFICHÉ      AP 2.3  PDF            Ap 2.3/AP 3 documentation.pdf
+AFFICHÉ      AP 2.3  PDF            Ap 2.3/Adresse IP (Fixe serveur).pdf
+AFFICHÉ      AP 2.3  PDF            Ap 2.3/M2L-Contexte-V1.1.pdf
+AFFICHÉ      AP 2.3  PDF            Ap 2.3/Répartition des Taches et des Rôles sur le Recettage.pdf
+AFFICHÉ      AP 2.3  PDF            Ap 2.3/Répartition des Taches.pdf
+AFFICHÉ      AP 2.3  Lien           Ap 2.3/Trello.txt
+AFFICHÉ      AP 2.3  PDF            Ap 2.3/plan d’adresse -1.pdf
+AFFICHÉ      AP 2.3  PDF            Ap 2.3/recettage mission2-3.pdf
+NON AFFICHÉ  a revoir certain document sont les meme ou a rajouter modifier - Groupe AP 1.4 Architecture réseau/Ancienne Répartition brouillo de l’équipe pour le TP 1.4 - SABLAN Lucas.pdf -> dossier « à revoir » (doublon ou brouillon de l’AP 1.4) : à décider
+NON AFFICHÉ  a revoir certain document sont les meme ou a rajouter modifier - Groupe AP 1.4 Architecture réseau/Répartition des équipes Faite - SABLAN Lucas.pdf -> dossier « à revoir » (doublon ou brouillon de l’AP 1.4) : à décider
+NON AFFICHÉ  a revoir certain document sont les meme ou a rajouter modifier - Groupe AP 1.4 Architecture réseau/Tache de Lucas/PARTIE   Analyse & Architecture Réseau SABLAN Lucas.pdf -> dossier « à revoir » (doublon ou brouillon de l’AP 1.4) : à décider
+NON AFFICHÉ  a revoir certain document sont les meme ou a rajouter modifier - Groupe AP 1.4 Architecture réseau/Taches Adriano/Etude des bâtiment + choix du câblage + recommandation position prise et baie.docx -> dossier « à revoir » (doublon ou brouillon de l’AP 1.4) : à décider
+NON AFFICHÉ  a revoir certain document sont les meme ou a rajouter modifier - Groupe AP 1.4 Architecture réseau/Taches Adriano/image.plan.cablege.png -> dossier « à revoir » (doublon ou brouillon de l’AP 1.4) : à décider
+NON AFFICHÉ  a revoir certain document sont les meme ou a rajouter modifier - Groupe AP 1.4 Architecture réseau/Taches Adriano/🔌 PLAN DE CÂBLAGE — BÂTIMENT PRINCIPAL _ AILE EST _ AILE OUEST.docx -> dossier « à revoir » (doublon ou brouillon de l’AP 1.4) : à décider
+NON AFFICHÉ  a revoir certain document sont les meme ou a rajouter modifier - Groupe AP 1.4 Architecture réseau/Taches zois/packet tracer zois.PNG -> dossier « à revoir » (doublon ou brouillon de l’AP 1.4) : à décider
+NON AFFICHÉ  a revoir certain document sont les meme ou a rajouter modifier - Groupe AP 1.4 Architecture réseau/Tâches à faire pour le projet.pdf -> dossier « à revoir » (doublon ou brouillon de l’AP 1.4) : à décider
+NON AFFICHÉ  a revoir certain document sont les meme ou a rajouter modifier - Groupe AP 1.4 Architecture réseau/les taches WIAM NCIRI/Explication de mes taches - WIAM.pdf -> dossier « à revoir » (doublon ou brouillon de l’AP 1.4) : à décider
+NON AFFICHÉ  a revoir certain document sont les meme ou a rajouter modifier - Groupe AP 1.4 Architecture réseau/les taches WIAM NCIRI/Partie WIAM – Matériel & Architecture réseau.pdf -> dossier « à revoir » (doublon ou brouillon de l’AP 1.4) : à décider
+
+AP 1.3 : aucun dossier ni document pour l’instant.
+
+Hors page AP (assets/documents) : sujet de veille 2026-2027, présentation de veille, CV, prompt maître.
+
+POINTS À CONFIRMER
+1. « AP 3 documentation.pdf » est placé dans AP 2.3 : son contenu (domaine, NTFS, partage) et son titre « Mission 3 » correspondent à l’AP 2.3. Confirme-le.
+2. Le contexte M2L (3 copies identiques) reste dans AP 2.1, 2.2 et 2.3, et le schéma global M2L reste dans AP 2.1. Dis-moi si tu préfères un seul emplacement.
+3. Le dossier « a revoir… » (AP 1.4) n’est pas affiché : ses fichiers sont des doublons, sauf « Ancienne Répartition brouillon », présent uniquement là.
+4. « tp swsithc config.pdf » n’est pas affiché car il contient un mot de passe. Comme il est dans le dépôt, il reste accessible par son adresse : retire-le du dépôt ou anonymise-le avant publication.

@@ -1,0 +1,358 @@
+/* ========================================= 
+   VARIABLES GLOBALES (Couleurs et polices) 
+   ========================================= */ 
+:root { 
+    --couleur-principale: #2c3e50; /* Bleu très foncé/Gris */ 
+    --couleur-secondaire: #3498db; /* Bleu clair dynamique */ 
+    --couleur-texte: #333333; /* Gris foncé pour la lisibilité */ 
+    --couleur-fond: #f8f9fa; /* Gris très clair pour le fond du site */ 
+    --couleur-nav: #ffffff; /* Blanc pour la barre de navigation */ 
+} 
+ 
+/* ========================================= 
+   RESET DE BASE (Enlève les marges par défaut) 
+   ========================================= */ 
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+} 
+ 
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    color: var(--couleur-texte); 
+    background-color: var(--couleur-fond); 
+    line-height: 1.6; 
+    display: flex; 
+    flex-direction: column; 
+    min-height: 100vh; /* Permet au footer de rester en bas */ 
+} 
+ 
+/* ========================================= 
+   BARRE DE NAVIGATION (Header) 
+   ========================================= */ 
+header { 
+    background-color: var(--couleur-nav); 
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06); 
+    position: sticky; 
+    top: 0; 
+    z-index: 1000; 
+    width: 100%;
+} 
+ 
+nav { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 1rem 5%; 
+    max-width: 1400px; 
+    margin: 0 auto; 
+} 
+ 
+/* --- Le Logo et le lien PortFolio --- */ 
+.logo {
+    display: flex;
+    flex-direction: row; 
+    align-items: center; 
+    gap: 15px; 
+}
+
+.logo a { 
+    display: flex;
+    align-items: center;
+    font-size: 1.3rem; 
+    font-weight: bold; 
+    text-decoration: none; 
+    color: var(--couleur-principale); 
+    white-space: nowrap; 
+} 
+
+.site-logo {
+    height: 45px; 
+    width: auto;  
+    display: block;
+    object-fit: contain;
+}
+ 
+/* --- Les liens du menu --- */ 
+.nav-links { 
+    list-style: none; 
+    display: flex; 
+    align-items: center;
+    gap: 1.8px; /* Espacement ajusté */
+    gap: 1.8rem;
+    margin: 0;
+} 
+ 
+.nav-links a { 
+    display: inline-block;
+    text-decoration: none; 
+    color: var(--couleur-texte); 
+    font-weight: 500; 
+    font-size: 1rem;
+    white-space: nowrap; /* Empêche les retours à la ligne sur les libellés du menu */
+    transition: color 0.3s ease; 
+} 
+ 
+.nav-links a:hover { 
+    color: var(--couleur-secondaire); 
+} 
+ 
+/* Bouton menu mobile */ 
+.burger { 
+    display: none; 
+    font-size: 1.8rem; 
+    background: none; 
+    border: none; 
+    cursor: pointer; 
+    color: var(--couleur-principale); 
+} 
+ 
+/* ========================================= 
+   CONTENU PRINCIPAL (Main) 
+   ========================================= */ 
+main { 
+    flex: 1; 
+    padding: 5rem 5%; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center; 
+    text-align: center; 
+} 
+
+#presentation {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem; 
+}
+ 
+h1 { 
+    font-size: 2.8rem; 
+    color: var(--couleur-principale); 
+    line-height: 1.2;
+    margin: 0; 
+} 
+ 
+h2 { 
+    font-size: 1.4rem; 
+    color: var(--couleur-secondaire); 
+    font-weight: 500; 
+    margin: 0; 
+} 
+ 
+p { 
+    font-size: 1.1rem; 
+    color: #444444; 
+    line-height: 1.8;
+    margin: 0; 
+} 
+ 
+/* ========================================= 
+   PIED DE PAGE (Footer) 
+   ========================================= */ 
+footer { 
+    text-align: left; 
+    padding: 1.5rem 5%;
+    background-color: var(--couleur-principale); 
+    color: white; 
+    font-size: 0.95rem; 
+    width: 100%;
+    margin-top: auto; 
+} 
+ 
+footer p {
+    color: white; /* S'assure que le texte restauré du footer est bien blanc et lisible */
+    margin: 0;
+}
+
+/* ========================================= 
+   BOUTONS ET ÉLÉMENTS D'ACTION 
+   ========================================= */ 
+.btn-principal { 
+    display: inline-block; 
+    background-color: var(--couleur-secondaire); 
+    color: var(--couleur-fond); 
+    padding: 12px 24px; 
+    text-decoration: none; 
+    border-radius: 6px; 
+    font-weight: bold; 
+    transition: background-color 0.3s ease, transform 0.2s ease; 
+} 
+ 
+.btn-principal:hover { 
+    background-color: var(--couleur-principale); 
+    color: #ffffff;
+    transform: translateY(-2px); 
+} 
+ 
+/* ========================================= 
+   RESPONSIVE DESIGN (Tablettes et Mobiles) 
+   ========================================= */ 
+@media screen and (max-width: 1200px) {
+    .nav-links {
+        gap: 1.2rem; 
+    }
+    .logo a {
+        font-size: 1.15rem;
+    }
+}
+
+@media screen and (max-width: 1024px) { 
+    .nav-links { 
+        display: none;  
+        flex-direction: column; 
+        width: 100%; 
+        position: absolute; 
+        top: 100%; 
+        left: 0; 
+        background-color: var(--couleur-nav); 
+        text-align: center; 
+        padding: 2rem 0; 
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1); 
+        gap: 1.5rem;
+    } 
+ 
+    .nav-links.active { 
+        display: flex; 
+    } 
+ 
+    .burger { 
+        display: block; 
+    } 
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    h2 {
+        font-size: 1.2rem;
+    }
+}
+
+/* =========================================================
+   MODE SOMBRE — variables et bouton de thème
+   Le thème clair reste le thème par défaut.
+   ========================================================= */
+:root {
+    color-scheme: light;
+    --couleur-principale: #2c3e50;
+    --couleur-secondaire: #3498db;
+    --couleur-texte: #333333;
+    --couleur-fond: #f8f9fa;
+    --couleur-nav: #ffffff;
+    --couleur-surface: #ffffff;
+    --couleur-surface-secondaire: #f3f6f9;
+    --couleur-bordure: #e3eaf0;
+    --couleur-texte-secondaire: #647382;
+    --ombre-nav: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+    --couleur-principale: #e4edf6;
+    --couleur-secondaire: #72bfff;
+    --couleur-texte: #e2e8f0;
+    --couleur-fond: #111827;
+    --couleur-nav: #172334;
+    --couleur-surface: #1c293a;
+    --couleur-surface-secondaire: #243449;
+    --couleur-bordure: #34465b;
+    --couleur-texte-secondaire: #aab8c8;
+    --ombre-nav: 0 2px 14px rgba(0,0,0,0.25);
+}
+
+body, header, footer, main, #presentation {
+    transition: background-color .25s ease, color .25s ease;
+}
+
+header {
+    background-color: var(--couleur-nav);
+    box-shadow: var(--ombre-nav);
+}
+
+.logo a, .burger {
+    color: var(--couleur-principale);
+}
+
+.nav-links a {
+    color: var(--couleur-texte);
+}
+
+
+.theme-toggle {
+    display: inline-grid;
+    flex: 0 0 auto;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    margin-left: 1.1rem;
+    border: 1px solid var(--couleur-bordure);
+    border-radius: 50%;
+    background: var(--couleur-surface-secondaire);
+    color: var(--couleur-texte);
+    font-size: 1.15rem;
+    line-height: 1;
+    cursor: pointer;
+    transition: transform .2s ease, background-color .2s ease, border-color .2s ease;
+}
+
+.theme-toggle:hover {
+    transform: translateY(-2px);
+    border-color: var(--couleur-secondaire);
+}
+
+.theme-toggle:focus-visible {
+    outline: 3px solid var(--couleur-secondaire);
+    outline-offset: 3px;
+}
+
+.theme-toggle-icon {
+    display: block;
+}
+
+/* Couleurs des pages générales en mode sombre */
+html[data-theme="dark"] h1,
+html[data-theme="dark"] .logo a {
+    color: var(--couleur-principale);
+}
+
+/* Les sous-titres conservent l'accent bleu du portfolio en mode sombre. */
+html[data-theme="dark"] h2 {
+    color: var(--couleur-secondaire);
+}
+
+html[data-theme="dark"] p {
+    color: var(--couleur-texte);
+}
+
+html[data-theme="dark"] footer {
+    background-color: #0b1220;
+}
+
+@media screen and (max-width: 1024px) {
+    .burger {
+        margin-left: auto;
+    }
+
+    .theme-toggle {
+        margin-left: .6rem;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    .nav-links {
+        order: 4;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body, header, footer, main, #presentation, .theme-toggle {
+        transition: none;
+    }
+}

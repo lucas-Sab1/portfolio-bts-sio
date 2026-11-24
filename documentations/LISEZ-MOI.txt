@@ -1,0 +1,43 @@
+PORTFOLIO - MODE SOMBRE ET INTEGRATION
+======================================
+
+1. CE QUI A ETE FAIT
+- Bouton soleil / lune en haut a droite de la navigation, sur les 9 pages.
+- Le choix est memorise et applique avant l'affichage de la page : plus de flash clair a chaque changement de page.
+- Les bleus, les titres et les icones gardent leurs couleurs en mode sombre.
+- Un caractere parasite en tete de css/ap-stages.css a ete retire.
+- Le lien du CV dans "A propos" fonctionne de nouveau (voir 3).
+
+2. OU PLACER LES FICHIERS
+Le plus simple : copie le contenu de ce ZIP dans ton dossier en ecrasant les fichiers de meme nom.
+Fichiers modifies :
+- index.html, ap.html, stage-1.html, stage-2.html, a-propos.html, cybersecurite.html,
+  identite-numerique.html, guide.html, methodologie-veille.html
+- css/style.css, css/ap-stages.css
+- js/script.js, js/veilles.js
+Attention : si ton data/veilles.json a ete mis a jour par le bot depuis ce ZIP, garde ta version (ne l'ecrase pas).
+
+3. NOMS DE FICHIERS AVEC ACCENTS
+Dans assets/documents, les noms doivent etre :
+- CV - Lucas Sablan Employé Polyvalent.pdf
+- PrésentationVeille.pdf
+- PROMPT MAÎTRE — CRÉATION DE MON PORTFOLIO BTS SIO SISR-.txt
+Si tes fichiers portent "#U00e9" ou "#U00ce" a la place des accents, renomme-les comme ci-dessus.
+
+4. AJOUTER LES DOCUMENTS D'UN ATELIER (exemple : AP 1.4)
+a) Depose les fichiers dans documentation/Ap 1.4/ (les dossiers Ap 1.1 a Ap 2.3 sont vides dans ce ZIP).
+b) Dans ap.html, carte "AP 1.4", remplace une ligne "À ajouter" par :
+
+   <div class="file-row">
+       <span class="file-name"><span class="file-icon">▤</span> <a href="documentation/Ap%201.4/NOM-DU-FICHIER.pdf">Présentation de l’atelier</a></span>
+       <span class="file-type">Document</span>
+       <span class="file-state">Disponible</span>
+   </div>
+
+c) Remplace le texte "Ajoute ici une courte présentation..." par ta description.
+d) Meme principe pour les autres ateliers et pour les stages.
+
+5. TEST RAPIDE
+- Ouvre index.html, clique sur la lune, puis change de page : le mode sombre doit rester sans clignotement.
+- Ouvre AP 1.4 et teste un lien de document.
+- Teste le menu burger sur un telephone ou une fenetre etroite.

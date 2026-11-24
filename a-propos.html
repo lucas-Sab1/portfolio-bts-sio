@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos - Lucas SABLAN</title>
+    
+    <!-- Favicon dans l'onglet -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/logo portfolio sio.svg">
+    
+    <!-- Lien vers notre fichier CSS -->
+    <script>
+        // Applique le thème mémorisé avant le chargement du CSS pour éviter le flash clair/sombre.
+        (function () {
+            try {
+                const theme = localStorage.getItem('portfolio-theme');
+                document.documentElement.dataset.theme = theme === 'dark' ? 'dark' : 'light';
+            } catch (error) {
+                document.documentElement.dataset.theme = 'light';
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- EN-TÊTE ET NAVIGATION -->
+    <header>
+        <nav>
+            <div class="logo">
+                <!-- Logo visuel sur le site -->
+                <a href="index.html">
+                    <img src="assets/images/logo portfolio sio.svg" alt="Logo Portfolio" class="site-logo">
+                </a>
+                <!-- Lien texte à droite du logo -->
+                <a href="index.html">
+                    PortFolio/SABLAN.Lucas
+                </a>
+            </div>
+            
+            <!-- Menu burger pour mobile -->
+            <button class="burger" aria-label="Ouvrir le menu">
+                ☰
+            </button>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Présentation</a></li>
+                <li><a href="identite-numerique.html">L’identité numérique</a></li>
+                <li><a href="cybersecurite.html">Cybersécurité</a></li>
+                <li><a href="ap.html">AP</a></li>
+                <li><a href="stage-1.html">Stage_1</a></li>
+                <li><a href="stage-2.html">Stage_2</a></li>
+                <li><a href="guide.html">Guide</a></li>
+                <li><a href="a-propos.html">À propos</a></li>
+            </ul>
+            <button class="theme-toggle" type="button"
+                    aria-label="Activer le mode sombre"
+                    aria-pressed="false"
+                    title="Activer le mode sombre">
+                <span class="theme-toggle-icon" aria-hidden="true">☀️</span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- CONTENU PRINCIPAL DE LA PAGE -->
+    <main>
+        <section id="a-propos" class="conteneurs-details">
+            <h1>À propos de moi</h1>
+            
+            <div class="texte-presentation">
+                <p>Actuellement étudiant en BTS SIO (Services Informatiques aux Organisations) option SISR (Solutions d'Infrastructure, Systèmes et Réseaux), je me spécialise dans l'administration et la sécurisation des infrastructures informatiques.</p>
+                <p>À travers ma formation et mes expériences professionnelles, j'ai développé des compétences techniques en déploiement de serveurs, gestion des réseaux et application de politiques de cybersécurité. Ce portfolio retrace mon parcours, mes projets et les compétences acquises durant ces deux années.</p>
+            </div>
+
+            <div class="action-cv">
+                <!-- Le lien pointe vers un dossier "assets" -->
+                <a href="assets/documents/CV - Lucas Sablan Employé Polyvalent.pdf" target="_blank" class="btn-principal">Consulter mon CV</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIED DE PAGE -->
+    <footer>
+        <p>&copy; 2026 - Lucas SABLAN | Portfolio BTS SIO SISR</p>
+    </footer>
+
+    <!-- Lien vers notre fichier JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
