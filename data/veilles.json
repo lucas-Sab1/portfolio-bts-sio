@@ -43,44 +43,44 @@
   ],
   "identite_numerique": [
     {
-      "titre": "Privacy for Kids : le CEPD lance une plateforme dédiée à la vie privée des enfants",
-      "date": "Wed, 04 Nov 2026 13:00:00 +0100",
+      "titre": "Acteurs du secteur de la livraison : comment définir les responsabilités au regard du RGPD ?",
+      "date": "Tue, 24 Nov 2026 13:00:00 +0100",
       "source": "CNIL",
-      "lien": "https://www.cnil.fr/fr/cepd-privacy-for-kids",
-      "resume": "Le Comité européen de la protection des données (CEPD), en lien avec différentes autorités de protection de données, dont la CNIL, lance sa plateforme Privacy for kids dédiée à l’éducation au numérique.",
-      "analyse": "Cette actualité permet de rester informé sur les évolutions concernant la protection des données et l'identité numérique."
-    },
-    {
-      "titre": "Cybersécurité des collectivités territoriales : la CNIL prononce dix sanctions",
-      "date": "Mon, 09 Nov 2026 13:00:00 +0100",
-      "source": "CNIL",
-      "lien": "https://www.cnil.fr/fr/sanctions-cybersecurite-collectivites-territoriales",
-      "resume": "En novembre 2026, la CNIL a prononcé dix sanctions simplifiées à l’encontre de collectivités territoriales et d’un établissement public, pour des manquements relatifs à la cybersécurité.",
-      "analyse": "Cette information est utile pour ma veille car elle permet de suivre les questions liées à l'authentification, aux données personnelles et à la vie privée."
-    },
-    {
-      "titre": "Revoir le webinaire - Nouveau régime de la prospection téléphonique : comment et quand recueillir le consentement de la personne concernée ?",
-      "date": "Mon, 19 Oct 2026 14:00:00 +0200",
-      "source": "CNIL",
-      "lien": "https://www.cnil.fr/fr/webinaire-demarchage-telephonique",
-      "resume": "La CNIL vous propose de décrypter un sujet ou une actualité en lien avec la protection des données à travers&nbsp;une série de webinaires. Retrouvez ce nouvel épisode consacré à la prospection téléphonique.",
+      "lien": "https://www.cnil.fr/fr/acteurs-secteur-livraison-responsabilites",
+      "resume": "Dans le cadre de leurs activités, les professionnels de la livraison sont amenés à traiter des données personnelles. Dans la plupart des cas, la CNIL considère que le transporteur est responsable de traitement, mais ce n’est pas systématique. Comment clarifier les rôles de chacun&nbsp;?",
       "analyse": "Cette actualité m'intéresse car elle montre l'évolution des règles et des pratiques concernant l'identité numérique."
     },
     {
-      "titre": "Cookies et application mobile : sanctions de 7 millions d’euros à l’encontre des sociétés FNAC DARTY PARTICIPATIONS ET SERVICES et FNAC DIRECT",
-      "date": "Thu, 29 Oct 2026 13:00:00 +0100",
+      "titre": "IA et éducation : une résolution mondiale pour la protection des données",
+      "date": "Fri, 20 Nov 2026 13:00:00 +0100",
       "source": "CNIL",
-      "lien": "https://www.cnil.fr/fr/sanction-cookies-app-fnac",
-      "resume": "Le 22 octobre 2026, la CNIL a sanctionné les sociétés FNAC DARTY PARTICIPATIONS ET SERVICES et FNAC DIRECT d’une amende de 7&nbsp;millions d’euros pour non-respect des règles applicables en matière de traceurs (cookies).",
+      "lien": "https://www.cnil.fr/fr/gpa-ia-education",
+      "resume": "En novembre 2026, l’Assemblée mondiale pour la protection de la vie privée (Global Privacy Assembly) a adopté une résolution sur l’intelligence artificielle dans le secteur de l’éducation. La CNIL revient sur les onze principes clés et les engagements pris.",
       "analyse": "Cette actualité est intéressante car elle permet de suivre les évolutions liées à l'identité numérique et à la protection des données personnelles."
     },
     {
-      "titre": "Journée RGPD à Poitiers : cybersécurité, IA et conformité au cœur des enjeux de protection des données",
-      "date": "Tue, 20 Oct 2026 14:00:00 +0200",
+      "titre": "48e Assemblée mondiale pour la protection de la vie privée (GPA)",
+      "date": "Fri, 20 Nov 2026 13:00:00 +0100",
       "source": "CNIL",
-      "lien": "https://www.cnil.fr/fr/journee-rgpd-2026-poitiers",
-      "resume": "La CNIL organise une nouvelle Journée RGPD à Poitiers le 1er décembre 2026. Cet évènement sera l’occasion d’échanger avec les acteurs du territoire sur les actualités en matière de protection des données personnelles et les enjeux concrets auxquels sont confrontés les professionnels.",
-      "analyse": "Cette information est utile pour ma veille car elle permet de suivre les questions liées à l'authentification, aux données personnelles et à la vie privée."
+      "lien": "https://www.cnil.fr/fr/48e-gpa",
+      "resume": "L’Assemblée mondiale pour la protection de la vie privée (ou Global Privacy Assembly), qui rassemble plus de 130 autorités de protection des données de plus de 80 pays, a adopté cinq résolutions dont deux sur l’Intelligence artificielle lors de sa réunion annuelle de novembre 2026.",
+      "analyse": "Cette actualité permet de rester informé sur les évolutions concernant la protection des données et l'identité numérique."
+    },
+    {
+      "titre": "Découvrez les lauréats du concours Trophées des classes 2026 « Comment je protège ma vie privée en ligne ? »",
+      "date": "Mon, 23 Nov 2026 13:00:00 +0100",
+      "source": "CNIL",
+      "lien": "https://www.cnil.fr/fr/trophees-des-classes-2026-laureats",
+      "resume": "La CNIL et le ministère de l’Éducation nationale dévoilent les classes gagnantes de l’édition 2026 des «&nbsp;Trophées des classes&nbsp;», un concours pour sensibiliser les élèves à leurs droits numériques et à la citoyenneté en ligne.",
+      "analyse": "Cette actualité permet de rester informé sur les évolutions concernant la protection des données et l'identité numérique."
+    },
+    {
+      "titre": "Trophées des classes 2027 - Ensemble, tous protégés sur Internet !",
+      "date": "Mon, 23 Nov 2026 13:00:00 +0100",
+      "source": "CNIL",
+      "lien": "https://www.cnil.fr/fr/trophees-des-classes-2027",
+      "resume": "Le ministère de l’Éducation nationale et la CNIL organisent le concours Trophées des classes dont la thématique, pour cette édition 2027, est&nbsp;: «&nbsp;Comment je sécurise mes données personnelles en ligne&nbsp;?&nbsp;».",
+      "analyse": "Cette actualité m'intéresse car elle montre l'évolution des règles et des pratiques concernant l'identité numérique."
     }
   ]
 }
