@@ -1,6 +1,14 @@
 {
   "cybersecurite": [
     {
+      "titre": "Bulletin d'actualité CERTFR-2026-ACT-015 (07 avril 2026)",
+      "date": "Tue, 07 Apr 2026 00:00:00 +0000",
+      "source": "CERT-FR / ANSSI",
+      "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-015/",
+      "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+      "analyse": "Cette actualité permet de rester informé sur les problèmes de sécurité informatique et sur les bonnes pratiques pour protéger les systèmes."
+    },
+    {
       "titre": "Vulnérabilités et risques des produits d’automatisation par IA agentique sur les postes de travail (13 avril 2026)",
       "date": "Mon, 13 Apr 2026 00:00:00 +0000",
       "source": "CERT-FR / ANSSI",
@@ -31,17 +39,17 @@
       "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2014-ACT-004/",
       "resume": "1 - Création du CERT-FR Le 21 janvier 2014, le CERTA a changé de nom pour devenir le CERT-FR (Computer Emergency Response Team - France). Le CERT-FR est le CERT gouvernemental français. Il apporte son soutien en matière de gestion d'incidents aux ministères, institutions, juridictions, autorités...",
       "analyse": "Cette actualité permet de rester informé sur les problèmes de sécurité informatique et sur les bonnes pratiques pour protéger les systèmes."
-    },
-    {
-      "titre": "Bulletin d'actualité CERTFR-2015-ACT-006 (09 février 2015)",
-      "date": "Mon, 09 Feb 2015 00:00:00 +0000",
-      "source": "CERT-FR / ANSSI",
-      "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2015-ACT-006/",
-      "resume": "1 - Rappel des vulnérabilités récentes dans Adobe Flash Player Adobe Flash Player est utilisé principalement par les navigateurs Internet pour afficher du contenu dynamique sur des pages web. Depuis le début de l'année, plusieurs vulnérabilités sur Adobe Flash Player ont été signalées par le...",
-      "analyse": "Cette publication permet de mieux comprendre les risques qui peuvent toucher les systèmes informatiques et les mesures mises en place pour les limiter."
     }
   ],
   "identite_numerique": [
+    {
+      "titre": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
+      "date": "Fri, 04 Dec 2026 13:00:00 +0100",
+      "source": "CNIL",
+      "lien": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
+      "resume": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement, ouvert par la présidente de la CNIL, Marie-Laure Denis, a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à l’intelligence artificielle ou à l’éducation, mais aussi sur l’évolution du rôle des DPO.",
+      "analyse": "Cette actualité est intéressante car elle permet de suivre les évolutions liées à l'identité numérique et à la protection des données personnelles."
+    },
     {
       "titre": "Acteurs du secteur de la livraison : comment définir les responsabilités au regard du RGPD ?",
       "date": "Tue, 24 Nov 2026 13:00:00 +0100",
@@ -73,14 +81,6 @@
       "lien": "https://www.cnil.fr/fr/trophees-des-classes-2026-laureats",
       "resume": "La CNIL et le ministère de l’Éducation nationale dévoilent les classes gagnantes de l’édition 2026 des «&nbsp;Trophées des classes&nbsp;», un concours pour sensibiliser les élèves à leurs droits numériques et à la citoyenneté en ligne.",
       "analyse": "Cette actualité permet de rester informé sur les évolutions concernant la protection des données et l'identité numérique."
-    },
-    {
-      "titre": "Trophées des classes 2027 - Ensemble, tous protégés sur Internet !",
-      "date": "Mon, 23 Nov 2026 13:00:00 +0100",
-      "source": "CNIL",
-      "lien": "https://www.cnil.fr/fr/trophees-des-classes-2027",
-      "resume": "Le ministère de l’Éducation nationale et la CNIL organisent le concours Trophées des classes dont la thématique, pour cette édition 2027, est&nbsp;: «&nbsp;Comment je sécurise mes données personnelles en ligne&nbsp;?&nbsp;».",
-      "analyse": "Cette actualité m'intéresse car elle montre l'évolution des règles et des pratiques concernant l'identité numérique."
     }
   ]
 }
