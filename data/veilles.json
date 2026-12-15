@@ -1,6 +1,22 @@
 {
   "cybersecurite": [
     {
+      "titre": "Bulletin d'actualité CERTFR-2015-ACT-006 (09 février 2015)",
+      "date": "Mon, 09 Feb 2015 00:00:00 +0000",
+      "source": "CERT-FR / ANSSI",
+      "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2015-ACT-006/",
+      "resume": "1 - Rappel des vulnérabilités récentes dans Adobe Flash Player Adobe Flash Player est utilisé principalement par les navigateurs Internet pour afficher du contenu dynamique sur des pages web. Depuis le début de l'année, plusieurs vulnérabilités sur Adobe Flash Player ont été signalées par le...",
+      "analyse": "Cette publication permet de mieux comprendre les risques qui peuvent toucher les systèmes informatiques et les mesures mises en place pour les limiter."
+    },
+    {
+      "titre": "Bulletin d'actualité CERTFR-2026-ACT-017 (13 avril 2026)",
+      "date": "Mon, 13 Apr 2026 00:00:00 +0000",
+      "source": "CERT-FR / ANSSI",
+      "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-017/",
+      "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+      "analyse": "Cette information est utile pour ma veille car elle permet de suivre les nouvelles techniques d'attaque et les solutions permettant de renforcer la sécurité."
+    },
+    {
       "titre": "Bulletin d'actualité CERTFR-2026-ACT-015 (07 avril 2026)",
       "date": "Tue, 07 Apr 2026 00:00:00 +0000",
       "source": "CERT-FR / ANSSI",
@@ -23,25 +39,33 @@
       "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-003/",
       "resume": "Le 20 janvier 2026, les détails de la vulnérabilité CVE-2026-24061, affectant *telnetd*, ont été publiés. Cette vulnérabilité permet à un attaquant de contourner l'authentification et de se connecter à une machine vulnérable en tant que l'utilisateur *root*. Elle a été introduite en mars 2015 et...",
       "analyse": "Cette publication permet de mieux comprendre les risques qui peuvent toucher les systèmes informatiques et les mesures mises en place pour les limiter."
-    },
-    {
-      "titre": "Expiration de certificats Secure Boot en juin 2026 (02 avril 2026)",
-      "date": "Thu, 02 Apr 2026 00:00:00 +0000",
-      "source": "CERT-FR / ANSSI",
-      "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-014/",
-      "resume": "Le démarrage sécurisé (UEFI Secure Boot) est une fonctionnalité de sécurité disponible sur les ordinateurs PC clients et serveurs depuis 2011. Son rôle est de sécuriser la séquence de démarrage de l’appareil, en vérifiant l’intégrité du code exécuté entre la mise sous tension et le démarrage du...",
-      "analyse": "Cette actualité est intéressante car elle permet de suivre les nouvelles menaces en cybersécurité et les moyens de protéger les systèmes d'information."
-    },
-    {
-      "titre": "Bulletin d'actualité CERTFR-2014-ACT-004 (24 janvier 2014)",
-      "date": "Fri, 24 Jan 2014 00:00:00 +0000",
-      "source": "CERT-FR / ANSSI",
-      "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2014-ACT-004/",
-      "resume": "1 - Création du CERT-FR Le 21 janvier 2014, le CERTA a changé de nom pour devenir le CERT-FR (Computer Emergency Response Team - France). Le CERT-FR est le CERT gouvernemental français. Il apporte son soutien en matière de gestion d'incidents aux ministères, institutions, juridictions, autorités...",
-      "analyse": "Cette actualité permet de rester informé sur les problèmes de sécurité informatique et sur les bonnes pratiques pour protéger les systèmes."
     }
   ],
   "identite_numerique": [
+    {
+      "titre": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFiP)",
+      "date": "Thu, 10 Dec 2026 13:00:00 +0100",
+      "source": "CNIL",
+      "lien": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
+      "resume": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.",
+      "analyse": "Cette actualité m'intéresse car elle montre l'évolution des règles et des pratiques concernant l'identité numérique."
+    },
+    {
+      "titre": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
+      "date": "Fri, 11 Dec 2026 13:00:00 +0100",
+      "source": "CNIL",
+      "lien": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
+      "resume": "Vous utilisez un logiciel pour trier des candidatures, attribuer des aides ou orienter des usagers ? Le RGPD encadre les décisions prises sans intervention humaine significative lorsqu’elles ont des conséquences importantes pour une personne. Cette FAQ vous aide à déterminer si l’article 22 du RGPD s’applique à votre situation.",
+      "analyse": "Cette actualité permet de rester informé sur les évolutions concernant la protection des données et l'identité numérique."
+    },
+    {
+      "titre": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+      "date": "Tue, 08 Dec 2026 13:00:00 +0100",
+      "source": "CNIL",
+      "lien": "https://www.cnil.fr/fr/paname",
+      "resume": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7&nbsp;décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de mémorisation de données personnelles pour les chercheurs, industriels et régulateurs.",
+      "analyse": "Cette actualité est intéressante car elle permet de suivre les évolutions liées à l'identité numérique et à la protection des données personnelles."
+    },
     {
       "titre": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
       "date": "Fri, 04 Dec 2026 13:00:00 +0100",
@@ -57,30 +81,6 @@
       "lien": "https://www.cnil.fr/fr/acteurs-secteur-livraison-responsabilites",
       "resume": "Dans le cadre de leurs activités, les professionnels de la livraison sont amenés à traiter des données personnelles. Dans la plupart des cas, la CNIL considère que le transporteur est responsable de traitement, mais ce n’est pas systématique. Comment clarifier les rôles de chacun&nbsp;?",
       "analyse": "Cette actualité m'intéresse car elle montre l'évolution des règles et des pratiques concernant l'identité numérique."
-    },
-    {
-      "titre": "IA et éducation : une résolution mondiale pour la protection des données",
-      "date": "Fri, 20 Nov 2026 13:00:00 +0100",
-      "source": "CNIL",
-      "lien": "https://www.cnil.fr/fr/gpa-ia-education",
-      "resume": "En novembre 2026, l’Assemblée mondiale pour la protection de la vie privée (Global Privacy Assembly) a adopté une résolution sur l’intelligence artificielle dans le secteur de l’éducation. La CNIL revient sur les onze principes clés et les engagements pris.",
-      "analyse": "Cette actualité est intéressante car elle permet de suivre les évolutions liées à l'identité numérique et à la protection des données personnelles."
-    },
-    {
-      "titre": "48e Assemblée mondiale pour la protection de la vie privée (GPA)",
-      "date": "Fri, 20 Nov 2026 13:00:00 +0100",
-      "source": "CNIL",
-      "lien": "https://www.cnil.fr/fr/48e-gpa",
-      "resume": "L’Assemblée mondiale pour la protection de la vie privée (ou Global Privacy Assembly), qui rassemble plus de 130 autorités de protection des données de plus de 80 pays, a adopté cinq résolutions dont deux sur l’Intelligence artificielle lors de sa réunion annuelle de novembre 2026.",
-      "analyse": "Cette actualité permet de rester informé sur les évolutions concernant la protection des données et l'identité numérique."
-    },
-    {
-      "titre": "Découvrez les lauréats du concours Trophées des classes 2026 « Comment je protège ma vie privée en ligne ? »",
-      "date": "Mon, 23 Nov 2026 13:00:00 +0100",
-      "source": "CNIL",
-      "lien": "https://www.cnil.fr/fr/trophees-des-classes-2026-laureats",
-      "resume": "La CNIL et le ministère de l’Éducation nationale dévoilent les classes gagnantes de l’édition 2026 des «&nbsp;Trophées des classes&nbsp;», un concours pour sensibiliser les élèves à leurs droits numériques et à la citoyenneté en ligne.",
-      "analyse": "Cette actualité permet de rester informé sur les évolutions concernant la protection des données et l'identité numérique."
     }
   ]
 }
